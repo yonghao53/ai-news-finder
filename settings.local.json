@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 30 npx tsx src/cli/index.ts)",
+      "Bash(rm -f output/*.md)",
+      "Bash(timeout 45 npx tsx src/cli/index.ts)",
+      "Bash(rm:*)",
+      "Bash(xargs grep:*)",
+      "Bash(grep -E \"\\\\.\\(md|txt\\)$\")",
+      "Bash(find C:\\\\Users\\\\ASUS\\\\Desktop\\\\ai news finder\\\\src:*)"
+    ]
+  }
+}
